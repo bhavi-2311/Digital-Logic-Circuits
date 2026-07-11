@@ -1,0 +1,75 @@
+
+================================================================================
+                    ECE ENGINEERING VISUALIZER STUDIO
+                         PROJECT REPORT
+================================================================================
+Generated: 7/10/2026, 5:02:26 PM
+
+================================================================================
+                        MODULES SUMMARY
+================================================================================
+
+1. DIGITAL LOGIC DESIGNER
+   -----------------------
+   - Parse and evaluate Boolean expressions with up to 3 variables
+   - Generate complete truth tables
+   - Simplify expressions using logic minimization
+   - Visualize logic gate diagrams
+
+   Usage: Enter expressions like:
+   - A AND B
+   - A + B (OR)
+   - A . B (AND)
+   - A' (NOT A)
+   - (A + B) . C
+
+2. SHANNON-HARTLEY SIMULATOR
+   -------------------------
+   - Calculate theoretical channel capacity
+   - Interactive bandwidth and SNR controls
+   - Real-time capacity vs bandwidth visualization
+
+   Formula: C = B × log₂(1 + SNR)
+
+   - Bandwidth range: 1 kHz to 100 MHz
+   - SNR range: 0 to 60 dB (automatically converted to linear)
+
+3. PASSIVE FILTER CONFIGURATOR
+   ---------------------------
+   - Low-pass and High-pass RC filter design
+   - Calculate cutoff frequency: fc = 1 / (2πRC)
+   - Interactive circuit diagram visualization
+   - Input validation for component values
+
+   Resistor range: 0.1 Ω to 1 MΩ
+   Capacitor range: 1 pF to 1000 μF
+
+================================================================================
+                         HOW TO USE
+================================================================================
+
+Each module operates independently:
+
+1. Navigate between modules using the tab buttons at the top
+2. Enter values or adjust sliders as needed
+3. Results update in real-time
+4. Validation warnings appear for edge cases
+
+================================================================================
+                       TECHNICAL NOTES
+================================================================================
+
+- All calculations use SI base units internally
+- Conversions are handled automatically
+- Graphs update dynamically as you change parameters
+- Truth tables support up to 3 boolean variables (A, B, C)
+
+================================================================================
+                      DOWNLOAD INFO
+================================================================================
+
+Report generated: 2026-07-10T11:32:26.212Z
+Application: ECE Engineering Visualizer Studio
+Version: 1.0.0
+
+================================================================================
